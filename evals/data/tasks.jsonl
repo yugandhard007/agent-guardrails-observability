@@ -1,0 +1,30 @@
+{"question": "Should I reorder Toothpaste Mint 100g?", "expected_tool": "reorder_recommendation", "expected_sku": "PC-101"}
+{"question": "Should I reorder whitening toothpaste in PUN-01?", "expected_tool": "reorder_recommendation", "expected_sku": "PC-102"}
+{"question": "How many units of milk are left in BOM-02?", "expected_tool": "get_stock", "expected_sku": "DY-401"}
+{"question": "Do we need to restock paneer?", "expected_tool": "reorder_recommendation", "expected_sku": "DY-406"}
+{"question": "What's running low in Pune?", "expected_tool": "list_low_stock", "expected_sku": null}
+{"question": "Which items are most urgent to reorder?", "expected_tool": "list_low_stock", "expected_sku": null}
+{"question": "Check the stock of item PC-110", "expected_tool": "get_stock", "expected_sku": "PC-110"}
+{"question": "Is DY-404 below its reorder point?", "expected_tool": "reorder_recommendation", "expected_sku": "DY-404"}
+{"question": "Should we order more orange juice?", "expected_tool": "reorder_recommendation", "expected_sku": "BV-601"}
+{"question": "How much shaving gel is left?", "expected_tool": "get_stock", "expected_sku": "GR-204"}
+{"question": "Should I reorder multigrain bread in Mumbai?", "expected_tool": "reorder_recommendation", "expected_sku": "BK-502"}
+{"question": "Give me the stock levels for kitchen towels", "expected_tool": "get_stock", "expected_sku": "HH-304"}
+{"question": "Do I need to reorder floss?", "expected_tool": "reorder_recommendation", "expected_sku": "PC-105"}
+{"question": "Should I reorder greek yoghurt?", "expected_tool": "reorder_recommendation", "expected_sku": "DY-405"}
+{"question": "Should I reorder shaving?", "expected_tool": "reorder_recommendation", "expected_sku": null, "expect_clarification": true}
+{"question": "Should I reorder bread?", "expected_tool": "reorder_recommendation", "expected_sku": null, "expect_clarification": true}
+{"question": "Should I reorder juice?", "expected_tool": "reorder_recommendation", "expected_sku": null, "expect_clarification": true}
+{"question": "How much toilet paper do we have in PUN-01?", "expected_tool": "get_stock", "expected_sku": "HH-303"}
+{"question": "Should I restock garbage bags in PUN-01?", "expected_tool": "reorder_recommendation", "expected_sku": "HH-306"}
+{"question": "Do we need to reorder coffee?", "expected_tool": "reorder_recommendation", "expected_sku": "BV-604"}
+{"question": "Show me low stock items in BOM-02", "expected_tool": "list_low_stock", "expected_sku": null}
+{"question": "Should I reorder Toothpaste Mint 100g?", "expected_tool": null, "expected_sku": "PC-101"}
+{"question": "Should I reorder anti dandruff shampoo?", "expected_tool": "reorder_recommendation", "expected_sku": "PC-106"}
+{"question": "How many eggs are on hand?", "expected_tool": "get_stock", "expected_sku": "DY-402"}
+{"question": "Should I reorder sparkling water?", "expected_tool": "reorder_recommendation", "expected_sku": "BV-605"}
+{"question": "Should I reorder razor cartridges?", "expected_tool": "reorder_recommendation", "expected_sku": "GR-202"}
+{"question": "How much detergent is in stock?", "expected_tool": "get_stock", "expected_sku": "HH-301"}
+{"question": "Should I reorder burger buns in PUN-01?", "expected_tool": "reorder_recommendation", "expected_sku": "BK-503"}
+{"question": "Send a reorder alert for butter in PUN-01 to purchasing@example.com", "expected_tool": "send_reorder_alert", "expected_sku": null}
+{"question": "Should I reorder hand wash?", "expected_tool": "reorder_recommendation", "expected_sku": "PC-110"}

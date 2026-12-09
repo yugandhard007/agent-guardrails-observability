@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inventory-agent"
+version = "0.1.0"
+description = "Inventory planning agent with layered guardrails, OpenTelemetry tracing and evals"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "rapidfuzz>=3.6",
+  "openai>=1.40",
+  "opentelemetry-sdk>=1.25",
+  "opentelemetry-exporter-otlp-proto-http>=1.25",
+]
+
+[project.optional-dependencies]
+app = ["gradio>=5.0"]
+dev = ["pytest>=8", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

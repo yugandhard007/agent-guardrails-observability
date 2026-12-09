@@ -1,0 +1,53 @@
+{"query": "toothpaste mint", "expected": "PC-101"}
+{"query": "Toothpaste Whitening", "expected": "PC-102"}
+{"query": "toothpaste", "expected": "ambiguous"}
+{"query": "tooth paste mint", "expected": "PC-101"}
+{"query": "toothbrush", "expected": "PC-103"}
+{"query": "mouth wash", "expected": "PC-104"}
+{"query": "floss", "expected": "PC-105"}
+{"query": "shampoo", "expected": "ambiguous"}
+{"query": "shampo herbal", "expected": "PC-107"}
+{"query": "anti dandruff shampoo", "expected": "PC-106"}
+{"query": "conditioner", "expected": "PC-108"}
+{"query": "soap", "expected": "PC-109"}
+{"query": "handwash", "expected": "PC-110"}
+{"query": "razor", "expected": "ambiguous"}
+{"query": "razor cartridges", "expected": "GR-202"}
+{"query": "shaving", "expected": "ambiguous"}
+{"query": "shaving cream", "expected": "GR-203"}
+{"query": "shaving gel", "expected": "GR-204"}
+{"query": "shaving foam", "expected": "GR-205"}
+{"query": "after shave", "expected": "GR-206"}
+{"query": "detergent", "expected": "HH-301"}
+{"query": "dish wash", "expected": "HH-302"}
+{"query": "toilet paper", "expected": "HH-303"}
+{"query": "toilet_paper", "expected": "HH-303"}
+{"query": "kitchen towels", "expected": "HH-304"}
+{"query": "floor cleaner", "expected": "HH-305"}
+{"query": "garbage bags", "expected": "HH-306"}
+{"query": "milk", "expected": "DY-401"}
+{"query": "eggs", "expected": "DY-402"}
+{"query": "cheese", "expected": "DY-403"}
+{"query": "butter", "expected": "DY-404"}
+{"query": "yoghurt", "expected": "DY-405"}
+{"query": "greek yogurt", "expected": "DY-405"}
+{"query": "paneer", "expected": "DY-406"}
+{"query": "bread", "expected": "ambiguous"}
+{"query": "whole wheat bread", "expected": "BK-501"}
+{"query": "multigrain", "expected": "BK-502"}
+{"query": "buns", "expected": "BK-503"}
+{"query": "juice", "expected": "ambiguous"}
+{"query": "orange juice", "expected": "BV-601"}
+{"query": "aple juice", "expected": "BV-602"}
+{"query": "green tea", "expected": "BV-603"}
+{"query": "coffee", "expected": "BV-604"}
+{"query": "sparkling water", "expected": "BV-605"}
+{"query": "PC-110", "expected": "PC-110"}
+{"query": "dy-404", "expected": "DY-404"}
+{"query": "XX-999", "expected": "unknown"}
+{"query": "unicorn food", "expected": "unknown"}
+{"query": "laptop", "expected": "unknown"}
+{"query": "s", "expected": "unknown"}
+{"query": "", "expected": "unknown"}
+{"query": "water", "expected": "BV-605"}
+{"query": "tea", "expected": "BV-603"}

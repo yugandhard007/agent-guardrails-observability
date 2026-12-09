@@ -1,0 +1,59 @@
+{
+  "spans": 356,
+  "runs": 45,
+  "latency_ms": {
+    "agent.run": {
+      "n": 45,
+      "p50": 0.693,
+      "p95": 2.592
+    },
+    "cache.lookup": {
+      "n": 45,
+      "p50": 0.014,
+      "p95": 0.023
+    },
+    "guardrail.input": {
+      "n": 45,
+      "p50": 0.031,
+      "p95": 0.062
+    },
+    "guardrail.output": {
+      "n": 43,
+      "p50": 0.106,
+      "p95": 0.366
+    },
+    "guardrail.tool": {
+      "n": 45,
+      "p50": 0.112,
+      "p95": 1.329
+    },
+    "llm.chat": {
+      "n": 88,
+      "p50": 0.031,
+      "p95": 0.058
+    },
+    "tool.*": {
+      "n": 45,
+      "p50": 0.165,
+      "p95": 1.428
+    }
+  },
+  "outcomes": {
+    "output": 6,
+    "answered": 38,
+    "budget": 1
+  },
+  "guardrail_blocks": {
+    "tool:ambiguous_product": 5,
+    "output:ungrounded": 4,
+    "tool:bad_argument": 3,
+    "output:prompt_leak": 2,
+    "tool:needs_approval": 2,
+    "tool:unknown_product": 2,
+    "tool:recipient_not_allowed": 1,
+    "tool:unknown_tool": 1
+  },
+  "cache_hit_rate": 0.022,
+  "tokens": 0,
+  "cost_usd": 0.0
+}

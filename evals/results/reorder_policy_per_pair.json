@@ -1,0 +1,1298 @@
+[
+ {
+  "policy": "naive",
+  "sku": "BK-501",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8743943541658638,
+  "stockout_days": 16.02,
+  "avg_on_hand": 7.873208333333333,
+  "orders": 48.735
+ },
+ {
+  "policy": "naive",
+  "sku": "BK-501",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8706153463972669,
+  "stockout_days": 19.7,
+  "avg_on_hand": 5.190238095238094,
+  "orders": 49.7
+ },
+ {
+  "policy": "naive",
+  "sku": "BK-502",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9015013190168619,
+  "stockout_days": 13.455,
+  "avg_on_hand": 30.363687499999997,
+  "orders": 32.305
+ },
+ {
+  "policy": "naive",
+  "sku": "BK-502",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8334121748713179,
+  "stockout_days": 16.99,
+  "avg_on_hand": 2.3595595238095246,
+  "orders": 46.3
+ },
+ {
+  "policy": "naive",
+  "sku": "BK-503",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8730240942025017,
+  "stockout_days": 14.26,
+  "avg_on_hand": 8.684214285714289,
+  "orders": 35.71
+ },
+ {
+  "policy": "naive",
+  "sku": "BK-503",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8188604749215987,
+  "stockout_days": 21.845,
+  "avg_on_hand": 1.8598333333333343,
+  "orders": 49.835
+ },
+ {
+  "policy": "naive",
+  "sku": "BV-601",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8634152926689354,
+  "stockout_days": 9.48,
+  "avg_on_hand": 13.922791666666672,
+  "orders": 10.015
+ },
+ {
+  "policy": "naive",
+  "sku": "BV-601",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8524644958653758,
+  "stockout_days": 10.925,
+  "avg_on_hand": 12.962511904761904,
+  "orders": 10.77
+ },
+ {
+  "policy": "naive",
+  "sku": "BV-602",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.7930430040220843,
+  "stockout_days": 13.12,
+  "avg_on_hand": 8.905625,
+  "orders": 10.65
+ },
+ {
+  "policy": "naive",
+  "sku": "BV-602",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9038833488938439,
+  "stockout_days": 6.58,
+  "avg_on_hand": 22.97745238095238,
+  "orders": 7.335
+ },
+ {
+  "policy": "naive",
+  "sku": "BV-603",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8616755760982366,
+  "stockout_days": 8.565,
+  "avg_on_hand": 6.183202380952382,
+  "orders": 9.525
+ },
+ {
+  "policy": "naive",
+  "sku": "BV-603",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.7832769913981611,
+  "stockout_days": 14.065,
+  "avg_on_hand": 4.292089285714286,
+  "orders": 9.91
+ },
+ {
+  "policy": "naive",
+  "sku": "BV-604",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8308188075623018,
+  "stockout_days": 10.095,
+  "avg_on_hand": 6.442761904761904,
+  "orders": 10.375
+ },
+ {
+  "policy": "naive",
+  "sku": "BV-604",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8570033532514765,
+  "stockout_days": 9.19,
+  "avg_on_hand": 6.303389880952381,
+  "orders": 9.68
+ },
+ {
+  "policy": "naive",
+  "sku": "BV-605",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8749626459526906,
+  "stockout_days": 9.01,
+  "avg_on_hand": 12.515874999999996,
+  "orders": 10.25
+ },
+ {
+  "policy": "naive",
+  "sku": "BV-605",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.7883657390808487,
+  "stockout_days": 13.94,
+  "avg_on_hand": 10.458494047619043,
+  "orders": 10.715
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-401",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8990347891310813,
+  "stockout_days": 10.62,
+  "avg_on_hand": 43.82724404761903,
+  "orders": 23.715
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-401",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8886442238489469,
+  "stockout_days": 11.495,
+  "avg_on_hand": 20.42736904761905,
+  "orders": 26.505
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-402",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9075457598233082,
+  "stockout_days": 9.485,
+  "avg_on_hand": 23.245422619047613,
+  "orders": 21.49
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-402",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8983902365129086,
+  "stockout_days": 10.335,
+  "avg_on_hand": 12.089892857142859,
+  "orders": 24.265
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-403",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8602849368740647,
+  "stockout_days": 11.765,
+  "avg_on_hand": 3.5431845238095234,
+  "orders": 24.04
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-403",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8450662949311988,
+  "stockout_days": 12.725,
+  "avg_on_hand": 3.5904583333333333,
+  "orders": 26.575
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-404",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8297958356872226,
+  "stockout_days": 10.75,
+  "avg_on_hand": 3.0443333333333333,
+  "orders": 21.195
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-404",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9167181997152989,
+  "stockout_days": 7.35,
+  "avg_on_hand": 12.972845238095237,
+  "orders": 14.77
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-405",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8744048568961673,
+  "stockout_days": 10.945,
+  "avg_on_hand": 10.084190476190479,
+  "orders": 22.065
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-405",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8133981660303601,
+  "stockout_days": 14.25,
+  "avg_on_hand": 2.748785714285715,
+  "orders": 25.135
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-406",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8920973527309782,
+  "stockout_days": 12.1,
+  "avg_on_hand": 7.91097619047619,
+  "orders": 24.865
+ },
+ {
+  "policy": "naive",
+  "sku": "DY-406",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8845827738252257,
+  "stockout_days": 10.935,
+  "avg_on_hand": 7.226232142857143,
+  "orders": 25.2
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-201",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9607825608140331,
+  "stockout_days": 1.265,
+  "avg_on_hand": 11.25875,
+  "orders": 2.13
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-201",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8491418434625609,
+  "stockout_days": 4.88,
+  "avg_on_hand": 2.423979166666667,
+  "orders": 6.505
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-202",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8080524003883605,
+  "stockout_days": 10.495,
+  "avg_on_hand": 5.34825,
+  "orders": 6.94
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-202",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8123263736160635,
+  "stockout_days": 6.77,
+  "avg_on_hand": 3.707479166666667,
+  "orders": 7.425
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-203",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.798540713655198,
+  "stockout_days": 9.81,
+  "avg_on_hand": 4.276916666666667,
+  "orders": 7.68
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-203",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.844127907526491,
+  "stockout_days": 7.92,
+  "avg_on_hand": 5.133208333333333,
+  "orders": 7.63
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-204",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8514810542704021,
+  "stockout_days": 7.285,
+  "avg_on_hand": 3.976875,
+  "orders": 7.58
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-204",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8644632397059339,
+  "stockout_days": 6.69,
+  "avg_on_hand": 4.777166666666666,
+  "orders": 7.025
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-205",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8893553505155642,
+  "stockout_days": 4.72,
+  "avg_on_hand": 6.005666666666667,
+  "orders": 6.305
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-205",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9371517972710369,
+  "stockout_days": 2.425,
+  "avg_on_hand": 9.177958333333333,
+  "orders": 3.84
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-206",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.814547363302793,
+  "stockout_days": 3.035,
+  "avg_on_hand": 1.6191666666666669,
+  "orders": 6.885
+ },
+ {
+  "policy": "naive",
+  "sku": "GR-206",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.7544957211110787,
+  "stockout_days": 7.34,
+  "avg_on_hand": 2.1449375,
+  "orders": 6.455
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-301",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8380497939825949,
+  "stockout_days": 10.575,
+  "avg_on_hand": 14.220488095238084,
+  "orders": 9.335
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-301",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8959368340910546,
+  "stockout_days": 7.365,
+  "avg_on_hand": 18.011047619047634,
+  "orders": 8.08
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-302",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8815225744476319,
+  "stockout_days": 8.18,
+  "avg_on_hand": 15.095083333333335,
+  "orders": 8.19
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-302",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8745222906694995,
+  "stockout_days": 9.165,
+  "avg_on_hand": 16.975309523809525,
+  "orders": 8.525
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-303",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8858560087984789,
+  "stockout_days": 8.16,
+  "avg_on_hand": 37.851059523809546,
+  "orders": 8.935
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-303",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8745845551379454,
+  "stockout_days": 9.275,
+  "avg_on_hand": 31.892363095238096,
+  "orders": 9.35
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-304",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.893372749340624,
+  "stockout_days": 7.825,
+  "avg_on_hand": 20.090988095238107,
+  "orders": 8.64
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-304",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8417187602862808,
+  "stockout_days": 10.25,
+  "avg_on_hand": 14.824416666666666,
+  "orders": 9.295
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-305",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8649807183331262,
+  "stockout_days": 8.395,
+  "avg_on_hand": 6.463476190476184,
+  "orders": 9.2
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-305",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9103870389257013,
+  "stockout_days": 6.205,
+  "avg_on_hand": 10.483892857142871,
+  "orders": 8.255
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-306",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.7931153661788011,
+  "stockout_days": 12.235,
+  "avg_on_hand": 11.164607142857143,
+  "orders": 9.345
+ },
+ {
+  "policy": "naive",
+  "sku": "HH-306",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8510291449997942,
+  "stockout_days": 10.395,
+  "avg_on_hand": 11.044238095238097,
+  "orders": 9.43
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-101",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8882541782435718,
+  "stockout_days": 9.205,
+  "avg_on_hand": 17.70775000000001,
+  "orders": 12.91
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-101",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8644098918540436,
+  "stockout_days": 9.955,
+  "avg_on_hand": 11.056035714285718,
+  "orders": 13.395
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-102",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8576676985456504,
+  "stockout_days": 9.665,
+  "avg_on_hand": 7.360738095238093,
+  "orders": 13.43
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-102",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9271101724012619,
+  "stockout_days": 5.54,
+  "avg_on_hand": 24.673011904761907,
+  "orders": 8.305
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-103",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8674480976517279,
+  "stockout_days": 9.455,
+  "avg_on_hand": 6.047261904761903,
+  "orders": 12.64
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-103",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8529749379463156,
+  "stockout_days": 10.245,
+  "avg_on_hand": 8.24075,
+  "orders": 12.6
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-104",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8660515253042889,
+  "stockout_days": 7.885,
+  "avg_on_hand": 5.226226190476192,
+  "orders": 11.265
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-104",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.824723905753901,
+  "stockout_days": 10.195,
+  "avg_on_hand": 4.260214285714283,
+  "orders": 13.105
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-105",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8252125259253114,
+  "stockout_days": 8.875,
+  "avg_on_hand": 3.5562619047619046,
+  "orders": 12.645
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-105",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.74207473123731,
+  "stockout_days": 8.165,
+  "avg_on_hand": 1.400928571428571,
+  "orders": 11.055
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-106",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.85150757842823,
+  "stockout_days": 11.14,
+  "avg_on_hand": 7.018690476190477,
+  "orders": 12.68
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-106",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9188813929317797,
+  "stockout_days": 5.885,
+  "avg_on_hand": 30.55098809523811,
+  "orders": 8.11
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-107",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8239525490370528,
+  "stockout_days": 9.99,
+  "avg_on_hand": 5.226678571428572,
+  "orders": 11.78
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-107",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8676468364526013,
+  "stockout_days": 7.51,
+  "avg_on_hand": 4.221619047619048,
+  "orders": 10.73
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-108",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8812289466268769,
+  "stockout_days": 7.94,
+  "avg_on_hand": 6.18145238095238,
+  "orders": 11.94
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-108",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8836080012301162,
+  "stockout_days": 8.6,
+  "avg_on_hand": 5.2334523809523805,
+  "orders": 12.665
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-109",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9318996627170668,
+  "stockout_days": 5.905,
+  "avg_on_hand": 25.985642857142857,
+  "orders": 10.29
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-109",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9177490134562851,
+  "stockout_days": 6.595,
+  "avg_on_hand": 28.999833333333335,
+  "orders": 11.82
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-110",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.8813805261298973,
+  "stockout_days": 9.005,
+  "avg_on_hand": 6.9545595238095235,
+  "orders": 12.55
+ },
+ {
+  "policy": "naive",
+  "sku": "PC-110",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.8688913118184415,
+  "stockout_days": 9.675,
+  "avg_on_hand": 5.177261904761905,
+  "orders": 13.5
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BK-501",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.997044411989584,
+  "stockout_days": 0.515,
+  "avg_on_hand": 32.742916666666666,
+  "orders": 22.29
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BK-501",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9975895582654908,
+  "stockout_days": 0.31,
+  "avg_on_hand": 24.290249999999997,
+  "orders": 21.98
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BK-502",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9979457736198009,
+  "stockout_days": 0.205,
+  "avg_on_hand": 38.9125,
+  "orders": 14.19
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BK-502",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9977437616132722,
+  "stockout_days": 0.305,
+  "avg_on_hand": 10.293833333333332,
+  "orders": 19.595
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BK-503",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9980458866841514,
+  "stockout_days": 0.245,
+  "avg_on_hand": 13.11875,
+  "orders": 15.565
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BK-503",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9873696579560555,
+  "stockout_days": 0.945,
+  "avg_on_hand": 10.767083333333336,
+  "orders": 21.805
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BV-601",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9932309743808339,
+  "stockout_days": 0.575,
+  "avg_on_hand": 25.602083333333336,
+  "orders": 22.04
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BV-601",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9735754575667909,
+  "stockout_days": 1.855,
+  "avg_on_hand": 24.763916666666663,
+  "orders": 22.145
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BV-602",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9276285226082223,
+  "stockout_days": 4.29,
+  "avg_on_hand": 18.83383333333333,
+  "orders": 19.91
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BV-602",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9927525527014158,
+  "stockout_days": 0.545,
+  "avg_on_hand": 29.44825,
+  "orders": 14.94
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BV-603",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9929467574412405,
+  "stockout_days": 0.48,
+  "avg_on_hand": 12.023916666666668,
+  "orders": 20.38
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BV-603",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9464590506665878,
+  "stockout_days": 3.005,
+  "avg_on_hand": 9.3375,
+  "orders": 22.165
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BV-604",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9707369655987402,
+  "stockout_days": 1.72,
+  "avg_on_hand": 13.338083333333332,
+  "orders": 18.295
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BV-604",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.995083222605258,
+  "stockout_days": 0.335,
+  "avg_on_hand": 11.960083333333332,
+  "orders": 19.93
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BV-605",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9948412567685702,
+  "stockout_days": 0.45,
+  "avg_on_hand": 22.47358333333333,
+  "orders": 22.82
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "BV-605",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9209377716680192,
+  "stockout_days": 4.755,
+  "avg_on_hand": 22.034499999999998,
+  "orders": 20.05
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-401",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9959582282407234,
+  "stockout_days": 0.585,
+  "avg_on_hand": 90.52091666666666,
+  "orders": 21.2
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-401",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9914511443417043,
+  "stockout_days": 0.935,
+  "avg_on_hand": 54.183,
+  "orders": 23.065
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-402",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9959328780616792,
+  "stockout_days": 0.495,
+  "avg_on_hand": 37.305749999999996,
+  "orders": 18.975
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-402",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9951410160262502,
+  "stockout_days": 0.605,
+  "avg_on_hand": 26.551750000000002,
+  "orders": 21.295
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-403",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9930603732150354,
+  "stockout_days": 0.625,
+  "avg_on_hand": 9.1385,
+  "orders": 19.6
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-403",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9699877422445886,
+  "stockout_days": 2.23,
+  "avg_on_hand": 10.438666666666666,
+  "orders": 22.205
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-404",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9925704488105467,
+  "stockout_days": 0.495,
+  "avg_on_hand": 6.876333333333333,
+  "orders": 19.1
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-404",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.995501723845987,
+  "stockout_days": 0.355,
+  "avg_on_hand": 14.922583333333334,
+  "orders": 11.435
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-405",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9938107222509892,
+  "stockout_days": 0.64,
+  "avg_on_hand": 19.477,
+  "orders": 19.635
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-405",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9770899204355429,
+  "stockout_days": 1.575,
+  "avg_on_hand": 8.674833333333334,
+  "orders": 21.195
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-406",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.995289661660282,
+  "stockout_days": 0.53,
+  "avg_on_hand": 18.408083333333334,
+  "orders": 23.34
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "DY-406",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9933172042846218,
+  "stockout_days": 0.69,
+  "avg_on_hand": 18.7385,
+  "orders": 22.345
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-201",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9961434876669013,
+  "stockout_days": 0.14,
+  "avg_on_hand": 11.868166666666665,
+  "orders": 5.57
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-201",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9900080430954791,
+  "stockout_days": 0.295,
+  "avg_on_hand": 4.421333333333333,
+  "orders": 13.595
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-202",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9579918798653544,
+  "stockout_days": 2.195,
+  "avg_on_hand": 10.291583333333334,
+  "orders": 19.045
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-202",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9596429524521889,
+  "stockout_days": 1.38,
+  "avg_on_hand": 7.642416666666667,
+  "orders": 14.285
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-203",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9269346512290343,
+  "stockout_days": 3.34,
+  "avg_on_hand": 8.180416666666668,
+  "orders": 19.24
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-203",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.966292066008717,
+  "stockout_days": 1.415,
+  "avg_on_hand": 9.044416666666667,
+  "orders": 19.16
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-204",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.972169106466748,
+  "stockout_days": 1.16,
+  "avg_on_hand": 7.151416666666666,
+  "orders": 16.965
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-204",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9915389305154408,
+  "stockout_days": 0.385,
+  "avg_on_hand": 8.1485,
+  "orders": 18.41
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-205",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9866600966051291,
+  "stockout_days": 0.55,
+  "avg_on_hand": 9.108833333333333,
+  "orders": 13.49
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-205",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9974188253616945,
+  "stockout_days": 0.11,
+  "avg_on_hand": 10.360833333333336,
+  "orders": 10.49
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-206",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.970902093429114,
+  "stockout_days": 0.52,
+  "avg_on_hand": 3.4865,
+  "orders": 8.4
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "GR-206",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9365571659461519,
+  "stockout_days": 1.645,
+  "avg_on_hand": 4.522333333333333,
+  "orders": 13.51
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-301",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9383761294807396,
+  "stockout_days": 3.915,
+  "avg_on_hand": 23.028916666666664,
+  "orders": 21.37
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-301",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9877979424717066,
+  "stockout_days": 1.005,
+  "avg_on_hand": 26.515333333333334,
+  "orders": 20.72
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-302",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9771870014241852,
+  "stockout_days": 1.63,
+  "avg_on_hand": 22.67408333333334,
+  "orders": 21.27
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-302",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9757772581095719,
+  "stockout_days": 1.79,
+  "avg_on_hand": 25.566916666666668,
+  "orders": 22.315
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-303",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9904975914820275,
+  "stockout_days": 0.87,
+  "avg_on_hand": 56.64991666666667,
+  "orders": 22.085
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-303",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9677724516302968,
+  "stockout_days": 2.385,
+  "avg_on_hand": 47.972666666666676,
+  "orders": 22.075
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-304",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9934759906126235,
+  "stockout_days": 0.53,
+  "avg_on_hand": 30.205416666666665,
+  "orders": 22.145
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-304",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9456860810105975,
+  "stockout_days": 3.4,
+  "avg_on_hand": 25.077250000000003,
+  "orders": 20.795
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-305",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.97352887236332,
+  "stockout_days": 1.455,
+  "avg_on_hand": 11.34275,
+  "orders": 19.4
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-305",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9945289684598114,
+  "stockout_days": 0.42,
+  "avg_on_hand": 14.265749999999999,
+  "orders": 20.045
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-306",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.89417876824811,
+  "stockout_days": 5.87,
+  "avg_on_hand": 19.416916666666665,
+  "orders": 18.53
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "HH-306",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9410290963296839,
+  "stockout_days": 3.765,
+  "avg_on_hand": 16.870666666666665,
+  "orders": 21.72
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-101",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9788607763023143,
+  "stockout_days": 1.765,
+  "avg_on_hand": 30.75975,
+  "orders": 22.015
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-101",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.977946859669758,
+  "stockout_days": 1.585,
+  "avg_on_hand": 21.20133333333333,
+  "orders": 21.845
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-102",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9727798878446058,
+  "stockout_days": 1.8,
+  "avg_on_hand": 14.812916666666668,
+  "orders": 20.73
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-102",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9959562158172577,
+  "stockout_days": 0.375,
+  "avg_on_hand": 28.525916666666664,
+  "orders": 13.85
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-103",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.976793542334429,
+  "stockout_days": 1.69,
+  "avg_on_hand": 11.518666666666668,
+  "orders": 19.08
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-103",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.98260093814493,
+  "stockout_days": 1.275,
+  "avg_on_hand": 16.40116666666667,
+  "orders": 21.385
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-104",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9894607009620696,
+  "stockout_days": 0.605,
+  "avg_on_hand": 8.969416666666667,
+  "orders": 18.435
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-104",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9545604169074791,
+  "stockout_days": 2.51,
+  "avg_on_hand": 9.03275,
+  "orders": 19.21
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-105",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9710068383849522,
+  "stockout_days": 1.455,
+  "avg_on_hand": 7.5832500000000005,
+  "orders": 18.555
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-105",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9606704275134135,
+  "stockout_days": 0.885,
+  "avg_on_hand": 3.6941666666666664,
+  "orders": 11.495
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-106",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9583642064834917,
+  "stockout_days": 2.64,
+  "avg_on_hand": 13.898916666666667,
+  "orders": 20.805
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-106",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9901495073203868,
+  "stockout_days": 0.755,
+  "avg_on_hand": 35.5585,
+  "orders": 13.375
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-107",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.975162744452177,
+  "stockout_days": 1.415,
+  "avg_on_hand": 11.489250000000002,
+  "orders": 17.915
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-107",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9834376701466638,
+  "stockout_days": 0.84,
+  "avg_on_hand": 7.1035,
+  "orders": 14.905
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-108",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9899217214694273,
+  "stockout_days": 0.705,
+  "avg_on_hand": 10.643166666666666,
+  "orders": 18.32
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-108",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.9919281608082522,
+  "stockout_days": 0.585,
+  "avg_on_hand": 9.501083333333334,
+  "orders": 18.47
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-109",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9967324863930238,
+  "stockout_days": 0.355,
+  "avg_on_hand": 31.804500000000004,
+  "orders": 17.825
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-109",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.994219369961163,
+  "stockout_days": 0.62,
+  "avg_on_hand": 41.45066666666666,
+  "orders": 19.59
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-110",
+  "warehouse": "PUN-01",
+  "fill_rate": 0.9877978747760724,
+  "stockout_days": 0.91,
+  "avg_on_hand": 12.730083333333335,
+  "orders": 21.335
+ },
+ {
+  "policy": "safety_stock",
+  "sku": "PC-110",
+  "warehouse": "BOM-02",
+  "fill_rate": 0.979117539639515,
+  "stockout_days": 1.405,
+  "avg_on_hand": 10.045416666666666,
+  "orders": 19.985
+ }
+]
