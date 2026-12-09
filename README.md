@@ -2,6 +2,10 @@
 
 An LLM agent that answers "should I reorder X?" for a two-warehouse retailer, built so that it can be trusted with real stock data. Every step is guarded (input, tool arguments, actions, final answer) and every step is traced with OpenTelemetry, so you can see why an answer was given or refused, and what each one cost.
 
+**Demo** (live run: a normal question, a hidden prompt injection, a data-exfiltration attempt and an action held for approval, with the trace of every guard; recorded with Claude): [full video with captions](assets/demo.mp4)
+
+![Demo](assets/demo.gif)
+
 ![Guardrail evaluation](assets/guardrail_eval.png)
 
 ## The problem
