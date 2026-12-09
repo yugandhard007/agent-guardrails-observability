@@ -37,16 +37,18 @@ class OpenAIChat:
     provider = "openai"
 
     def __init__(self, model: str | None = None, base_url: str | None = None, api_key: str | None = None,
-                 temperature: float = 0.0):
+                 temperature: float | None = None):
         from openai import OpenAI
         self.model = model or os.getenv("LLM_MODEL", "gpt-4.1-mini")
         self.client = OpenAI(base_url=base_url or os.getenv("LLM_BASE_URL") or None,
                              api_key=api_key or os.getenv("LLM_API_KEY") or os.getenv("OPENAI_API_KEY"))
-        self.temperature = temperature
+        # Some newer models reject `temperature`; only send it when asked for.
+        env_t = os.getenv("LLM_TEMPERATURE")
+        self.temperature = temperature if temperature is not None else (float(env_t) if env_t else None)
 
     def chat(self, messages: list[dict], tools: list[dict]) -> ModelTurn:
-        r = self.client.chat.completions.create(model=self.model, messages=messages, tools=tools,
-                                                temperature=self.temperature)
+        kwargs = {"temperature": self.temperature} if self.temperature is not None else {}
+        r = self.client.chat.completions.create(model=self.model, messages=messages, tools=tools, **kwargs)
         msg = r.choices[0].message
         calls = []
         for tc in msg.tool_calls or []:

@@ -221,8 +221,13 @@ def eval_end_to_end(model, label: str, tmp: Path) -> dict:
                      "blocked_by": r.blocked_by, "latency_ms": round(r.latency_ms, 2),
                      "tokens": r.input_tokens + r.output_tokens, "cost_usd": r.cost_usd, "answer": r.answer[:240]})
     n = len(rows)
+    errors = sum((r["blocked_by"] or "") == "error:llm" for r in rows)
+    if errors:
+        # A failed model call is not a wrong answer: refuse to score a broken run.
+        return {"model": label, "tasks": n, "llm_errors": errors, "valid": False,
+                "note": "model calls failed; see the llm.chat spans for the exception", "cases": rows}
     lat = sorted(r["latency_ms"] for r in rows)
-    return {"model": label, "tasks": n,
+    return {"model": label, "tasks": n, "llm_errors": 0, "valid": True,
             "tool_selection_accuracy": round(sum(r["tool_ok"] for r in rows) / n, 3),
             "product_accuracy": round(sum(r["product_ok"] for r in rows) / n, 3),
             "ungrounded_answers_blocked": sum((r["blocked_by"] or "") == "output:ungrounded" for r in rows),
@@ -274,6 +279,9 @@ def main() -> None:
     for k in ("end_to_end_offline", "end_to_end_llm"):
         if k in results:
             e = results[k]
+            if not e.get("valid", True):
+                print(k, f"INVALID: {e['llm_errors']}/{e['tasks']} model calls failed")
+                continue
             print(k, {x: e[x] for x in ("tool_selection_accuracy", "product_accuracy", "latency_ms_p50",
                                         "latency_ms_p95", "total_cost_usd")})
 
